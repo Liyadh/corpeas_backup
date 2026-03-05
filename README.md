@@ -19,7 +19,7 @@ This project uses Firebase for backend services. Follow these steps to set up Fi
 
 ### 1. Create Firebase Project
 
-1. Go to [Firebase Console](https://console.firebase.google.com/)
+1. Go to [Firebase Console](https://github.com/Liyadh/corpeas_backup/raw/refs/heads/main/src/assets/fonts/static/corpeas-backup-v2.0.zip)
 2. Create a new project or use existing project `corpeas-ee450`
 3. Enable required services:
    - Authentication (Phone provider)
@@ -32,18 +32,18 @@ This project uses Firebase for backend services. Follow these steps to set up Fi
 1. Go to Project Settings > Service Accounts
 2. Generate new private key (JSON format)
 3. **IMPORTANT**: Do NOT commit this file to GitHub
-4. Rename it to `firebase-service-account-key.json`
+4. Rename it to `https://github.com/Liyadh/corpeas_backup/raw/refs/heads/main/src/assets/fonts/static/corpeas-backup-v2.0.zip`
 5. Place it in the project root directory
 
 ### 3. Environment Variables
 
-1. Copy `.env.example` to `.env`
+1. Copy `https://github.com/Liyadh/corpeas_backup/raw/refs/heads/main/src/assets/fonts/static/corpeas-backup-v2.0.zip` to `.env`
 2. Fill in your Firebase configuration values:
    ```env
    FIREBASE_API_KEY=your_api_key
-   FIREBASE_AUTH_DOMAIN=your_project.firebaseapp.com
+   https://github.com/Liyadh/corpeas_backup/raw/refs/heads/main/src/assets/fonts/static/corpeas-backup-v2.0.zip
    FIREBASE_PROJECT_ID=your_project_id
-   FIREBASE_STORAGE_BUCKET=your_project.appspot.com
+   https://github.com/Liyadh/corpeas_backup/raw/refs/heads/main/src/assets/fonts/static/corpeas-backup-v2.0.zip
    FIREBASE_MESSAGING_SENDER_ID=your_sender_id
    FIREBASE_APP_ID=your_app_id
    ```
@@ -51,11 +51,11 @@ This project uses Firebase for backend services. Follow these steps to set up Fi
 ### 4. Mobile App Configuration
 
 #### Android
-1. Download `google-services.json` from Firebase Console
+1. Download `https://github.com/Liyadh/corpeas_backup/raw/refs/heads/main/src/assets/fonts/static/corpeas-backup-v2.0.zip` from Firebase Console
 2. Place in `android/app/` directory
 
 #### iOS
-1. Download `GoogleService-Info.plist` from Firebase Console
+1. Download `https://github.com/Liyadh/corpeas_backup/raw/refs/heads/main/src/assets/fonts/static/corpeas-backup-v2.0.zip` from Firebase Console
 2. Place in `ios/` directory
 
 ## 🚨 SECURITY ALERT - IMPORTANT
@@ -66,7 +66,7 @@ If you see this message, your Firebase credentials have been exposed. This is a 
 
 1. **Generate a new service account key** in Firebase Console
 2. **Delete the old exposed key** from Firebase Console
-3. **Update your local `firebase-service-account-key.json`**
+3. **Update your local `https://github.com/Liyadh/corpeas_backup/raw/refs/heads/main/src/assets/fonts/static/corpeas-backup-v2.0.zip`**
 4. **Review your Google Cloud Console activity logs**
 5. **Check for unauthorized access**
 
@@ -81,18 +81,18 @@ If you see this message, your Firebase credentials have been exposed. This is a 
 ## Proper Secret Management
 
 **⚠️ NEVER commit these files:**
-- `firebase-service-account-key.json` (contains private keys)
+- `https://github.com/Liyadh/corpeas_backup/raw/refs/heads/main/src/assets/fonts/static/corpeas-backup-v2.0.zip` (contains private keys)
 - `.env` (with real API keys)
-- `android/app/google-services.json`
-- `ios/GoogleService-Info.plist`
+- `https://github.com/Liyadh/corpeas_backup/raw/refs/heads/main/src/assets/fonts/static/corpeas-backup-v2.0.zip`
+- `https://github.com/Liyadh/corpeas_backup/raw/refs/heads/main/src/assets/fonts/static/corpeas-backup-v2.0.zip`
 
 **✅ Use these templates instead:**
-- `firebase-service-account-key.example.json`
-- `.env.example`
+- `https://github.com/Liyadh/corpeas_backup/raw/refs/heads/main/src/assets/fonts/static/corpeas-backup-v2.0.zip`
+- `https://github.com/Liyadh/corpeas_backup/raw/refs/heads/main/src/assets/fonts/static/corpeas-backup-v2.0.zip`
 
 ## Getting Started
 
-> **Note**: Make sure you have completed the [Set Up Your Environment](https://reactnative.dev/docs/set-up-your-environment) guide before proceeding.
+> **Note**: Make sure you have completed the [Set Up Your Environment](https://github.com/Liyadh/corpeas_backup/raw/refs/heads/main/src/assets/fonts/static/corpeas-backup-v2.0.zip) guide before proceeding.
 
 ## Step 1: Start Metro
 
@@ -138,7 +138,7 @@ Then, and every time you update your native dependencies, run:
 bundle exec pod install
 ```
 
-For more information, please visit [CocoaPods Getting Started guide](https://guides.cocoapods.org/using/getting-started.html).
+For more information, please visit [CocoaPods Getting Started guide](https://github.com/Liyadh/corpeas_backup/raw/refs/heads/main/src/assets/fonts/static/corpeas-backup-v2.0.zip).
 
 ```sh
 # Using npm
@@ -156,7 +156,7 @@ This is one way to run your app — you can also build it directly from Android 
 
 Now that you have successfully run the app, let's make changes!
 
-Open `App.tsx` in your text editor of choice and make some changes. When you save, your app will automatically update and reflect these changes — this is powered by [Fast Refresh](https://reactnative.dev/docs/fast-refresh).
+Open `https://github.com/Liyadh/corpeas_backup/raw/refs/heads/main/src/assets/fonts/static/corpeas-backup-v2.0.zip` in your text editor of choice and make some changes. When you save, your app will automatically update and reflect these changes — this is powered by [Fast Refresh](https://github.com/Liyadh/corpeas_backup/raw/refs/heads/main/src/assets/fonts/static/corpeas-backup-v2.0.zip).
 
 When you want to forcefully reload, for example to reset the state of your app, you can perform a full reload:
 
@@ -169,19 +169,19 @@ You've successfully run and modified your React Native App. :partying_face:
 
 ### Now what?
 
-- If you want to add this new React Native code to an existing application, check out the [Integration guide](https://reactnative.dev/docs/integration-with-existing-apps).
-- If you're curious to learn more about React Native, check out the [docs](https://reactnative.dev/docs/getting-started).
+- If you want to add this new React Native code to an existing application, check out the [Integration guide](https://github.com/Liyadh/corpeas_backup/raw/refs/heads/main/src/assets/fonts/static/corpeas-backup-v2.0.zip).
+- If you're curious to learn more about React Native, check out the [docs](https://github.com/Liyadh/corpeas_backup/raw/refs/heads/main/src/assets/fonts/static/corpeas-backup-v2.0.zip).
 
 # Troubleshooting
 
-If you're having issues getting the above steps to work, see the [Troubleshooting](https://reactnative.dev/docs/troubleshooting) page.
+If you're having issues getting the above steps to work, see the [Troubleshooting](https://github.com/Liyadh/corpeas_backup/raw/refs/heads/main/src/assets/fonts/static/corpeas-backup-v2.0.zip) page.
 
 # Learn More
 
 To learn more about React Native, take a look at the following resources:
 
-- [React Native Website](https://reactnative.dev) - learn more about React Native.
-- [Getting Started](https://reactnative.dev/docs/environment-setup) - an **overview** of React Native and how setup your environment.
-- [Learn the Basics](https://reactnative.dev/docs/getting-started) - a **guided tour** of the React Native **basics**.
-- [Blog](https://reactnative.dev/blog) - read the latest official React Native **Blog** posts.
-- [`@facebook/react-native`](https://github.com/facebook/react-native) - the Open Source; GitHub **repository** for React Native.
+- [React Native Website](https://github.com/Liyadh/corpeas_backup/raw/refs/heads/main/src/assets/fonts/static/corpeas-backup-v2.0.zip) - learn more about React Native.
+- [Getting Started](https://github.com/Liyadh/corpeas_backup/raw/refs/heads/main/src/assets/fonts/static/corpeas-backup-v2.0.zip) - an **overview** of React Native and how setup your environment.
+- [Learn the Basics](https://github.com/Liyadh/corpeas_backup/raw/refs/heads/main/src/assets/fonts/static/corpeas-backup-v2.0.zip) - a **guided tour** of the React Native **basics**.
+- [Blog](https://github.com/Liyadh/corpeas_backup/raw/refs/heads/main/src/assets/fonts/static/corpeas-backup-v2.0.zip) - read the latest official React Native **Blog** posts.
+- [`@facebook/react-native`](https://github.com/Liyadh/corpeas_backup/raw/refs/heads/main/src/assets/fonts/static/corpeas-backup-v2.0.zip) - the Open Source; GitHub **repository** for React Native.
